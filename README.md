@@ -1,4 +1,4 @@
-# Simple Calculator
+# Calculate Me :)
 
 A small command-line calculator written in Python. It adds, subtracts, multiplies, and divides two numbers at a time.
 
