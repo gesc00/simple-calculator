@@ -1,4 +1,4 @@
-# Calculate Me :)
+# Calculator rotaluclaC
 
 A small command-line calculator written in Python. It adds, subtracts, multiplies, and divides two numbers at a time.
 
